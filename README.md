@@ -19,7 +19,8 @@
 
  - ### Graduated in Computer Science at State University Of Paraná 🎓📘
  - ### I use Arch BTW 😆 (contains irony)
--  ### I really like JDM cars 🏎️
+-  ### I really like JDM cars, my fav are Mazda RX-7, Mazda 787B and Skyline R-32 🏎️
+-  ### Reader of Science Fiction, Cosmic Horror and Mangas 📚
 
 
 ## 🛠️ Tech Stack
@@ -35,10 +36,11 @@
 
 ## 🎓 Certifications
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/36b235c9-095d-49b9-9af5-702329d5412e" width="120" alt="Linux Essentials" />
+  <img src="https://github.com/user-attachments/assets/91cae496-b733-41b5-b2e3-343491bfa7f0" width="120" alt="AWS Solutions Architect – Associate" />
   <img src="https://github.com/user-attachments/assets/67f8166a-445b-4d74-982f-3702914b98db" width="120" alt="AWS Cloud Practitioner" />
   <img src="https://github.com/user-attachments/assets/ae220f7c-6d5e-4d84-b54a-4a295af59586" width="120" alt="AWS AI Practitioner" />
   <img src="https://github.com/user-attachments/assets/662c8536-0d67-47fc-9722-a6cb24505ccb" width="150" alt="OCI Foundations" />
+  <img src="https://github.com/user-attachments/assets/36b235c9-095d-49b9-9af5-702329d5412e" width="120" alt="Linux Essentials" />
 </p>
 
 
